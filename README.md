@@ -7,7 +7,7 @@ A responsive Pakistani boutique website for **NR Girl Dress Collection**, featur
 - `styles.css` — Custom editorial design system (`Cormorant Garamond` + `Plus Jakarta Sans`)
 - `script.js` — Filtering, search, sorting, wishlist, Quick View modal, WhatsApp ordering, shopping bag, and COD checkout flow
 - `assets/` — Campaign and product dress photography (`hero.jpg`, `emerald-festive.jpg`, `rose-lawn.jpg`, `ivory-bridal.jpg`, `mustard-pret.jpg`, `mint-chikankari.jpg`, `champagne-anarkali.jpg`, `detail-embroidery.jpg`, `detail-bridal.jpg`)
-- `standalone.html` — Single-file offline version with CSS, JS, and all images embedded as Base64 data URIs
+- `nr_girl_dress_collection.html` — Single-file offline version with CSS, JS, and all images embedded as Base64 data URIs
 
 ## Customization
 - Update `WHATSAPP_NUMBER` in `script.js` with your live boutique WhatsApp number.
